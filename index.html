@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en" class="bg-black">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Playfair:ital,opsz,wght@0,5..1200,300..900;1,5..1200,300..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Press+Start+2P&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="src/css/output.css">
+    <title>Suit-game</title>
+</head>
+<body class="font-press flex flex-col justify-center items-center min-h-screen">
+    <h1 class="text-white mb-5">SUIT-GAME</h1>
+
+    <div class="text-white flex flex-row gap-[15rem] mt-2">
+        <span>SCORE: <span id="scorePlayer">0</span></span>
+        <span>AI: <span id="scoreAi">0</span></span>
+    </div>
+
+    <canvas id="game" class="bg-white h-100 mt-5"></canvas>
+
+    <div class="text-5xl mt-3 flex flex-row gap-[4rem]">
+        <button data-value="gunting" class="choice-btn cursor-pointer" type="button">✌🏻</button>
+        <button data-value="kertas" class="choice-btn cursor-pointer">🖐🏻</button>
+        <button data-value="batu" class="choice-btn cursor-pointer">✊🏻</button>
+    </div>
+
+    <script src="src/js/main.js"></script>
+</body>
+</html>
